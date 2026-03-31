@@ -1,0 +1,18 @@
+# Ignorar compilações do NS-3
+build/
+.waf*
+.lock-waf*
+
+# Ignorar binários e executáveis pesados (opcional, mas recomendado)
+*.o
+*.out
+
+# Ignorar logs de simulação se forem muito grandes
+simulation_results/
+resultados_16_03/
+*.csv
+
+# Ignorar arquivos temporários do Python e SO
+__pycache__/
+*.pyc
+.DS_Store
