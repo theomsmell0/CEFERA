@@ -1,7 +1,7 @@
-# Ignorar compilações do NS-3
-build/
-.waf*
-.lock-waf*
+# APAGUE a linha ns-3-dev/ que colocamos antes e adicione estas:
+ns-3-dev/build/
+ns-3-dev/.waf*
+ns-3-dev/.lock-waf*
 
 # Ignorar binários e executáveis pesados (opcional, mas recomendado)
 *.o
