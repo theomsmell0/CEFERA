@@ -1,0 +1,60 @@
+# ns-3 build artifacts
+build/
+cmake-cache/
+.lock-ns3_*
+*.pyc
+__pycache__/
+
+# Compiled libraries and executables
+*.so
+*.a
+*.o
+*.dylib
+*.exe
+*.out
+
+# Project specific temporary folders (excluding sim_results and simulation_results)
+maxpower/
+novooptimized/
+optimized/
+randompower/
+results_optm.zip
+network_performance_metrics.png
+
+# Configuration and temporary files
+.ns3rc
+ns3config.txt
+compile_commands.json
+
+# IDEs and Editors
+.vscode/
+.idea/
+.eclipse/
+*.swp
+*~
+
+# Auxiliary scripts and generated content
+scripts_utilitarios/
+grafico/
+grafico_artigo_base/
+grafico_comparativo/
+grafico_comparativo_fa/
+grafico_comparativo_sebas_ronaldo/
+graficos_artigo/
+paper_figures/
+results_sebastiao/
+sim_results/
+simulation_results/
+simulation_results_ronaldo/
+simulation_results_ronaldo_old/
+simulation_results_sebas/
+temp/
+teste/
+shared_memory/
+simulation_output.log
+*.png
+*.pdf
+*.zip
+
+# Misc
+.DS_Store

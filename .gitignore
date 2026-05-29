@@ -1,1 +1,32 @@
-ns-3-dev/
+# Builds and binaries
+ns-3-dev/build/
+ns-3-dev/cmake-cache/
+ns-3-dev/CMakeFiles/
+ns-3-dev/.waf*
+ns-3-dev/.lock-waf*
+*.o
+*.out
+*.so
+*.a
+*.exe
+*.pyc
+__pycache__/
+
+# Simulation results and logs (Top-level or specific folders)
+simulation_results/
+resultados_16_03/
+sim_results/
+ns-3-dev/sim_results/
+*.log
+*.csv
+
+# Temp and archives
+temp/
+antigo_external_modules/
+*.zip
+*.tar.gz
+
+# System files
+.DS_Store
+.vscode/
+.idea/
