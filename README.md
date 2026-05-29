@@ -1,32 +1,28 @@
-# Artigo Ricardo - ns-3 Project
+# CEFERA
 
-Este repositório contém o código-fonte e as simulações para o projeto ns-3.
+This repository contains the source code and simulations for the ns-3 project.
 
-## Configuração Necessária
+## Required Setup
 
-Para a execução correta do projeto, siga os passos abaixo:
+To run the project correctly, follow the steps below:
 
-### 1. Ajuste de Diretórios
-**Importante:** Você deve revisar os scripts e arquivos de configuração para trocar todos os caminhos de diretório fixos pelo caminho correspondente na sua máquina local.
+### 1. Directory Adjustments
+**Important:** You must review the scripts and configuration files to replace all fixed directory paths with the corresponding paths on your local machine.
 
-### 2. Memória Compartilhada e Binários
-É necessário compilar todos os módulos de memória compartilhada e organizá-los:
+### 2. Shared Memory Modules
+You need to compile all shared memory modules located in the `external_modules` directory:
 
-1.  Na raiz do projeto, crie uma pasta chamada `external_modules`.
-2.  Compile os módulos de memória compartilhada necessários.
-3.  Coloque os binários resultantes (arquivos `.so`, etc.) dentro da pasta `external_modules`.
+1.  Navigate to the `external_modules` directory.
+2.  Compile the source files (`.cc`) into shared library files (`.so`).
+3.  Ensure the resulting binaries remain in the `external_modules` folder for the main project to access them.
 
-```bash
-mkdir external_modules
-```
-
-### 3. Execução do Projeto
-Para iniciar o projeto e rodar as simulações, utilize o seguinte comando:
+### 3. Running the Project
+To start the project and run the simulations, use the following command:
 
 ```bash
 python3 run_project.py
 ```
-*(Nota: Verifique se o nome do arquivo principal é `run_project.py` ou `run_python.py` conforme sua estrutura atual).*
+*(Note: Verify if the main file name is `run_project.py` or `run_python.py` according to your current structure).*
 
 ---
-*Nota: A pasta `external_modules` deve ser mantida localmente e geralmente não deve ser enviada para o controle de versão se contiver binários compilados específicos do sistema.*
+*Note: Compiled binaries are system-specific and are excluded from version control via `.gitignore`. Always recompile when moving to a new environment.*
